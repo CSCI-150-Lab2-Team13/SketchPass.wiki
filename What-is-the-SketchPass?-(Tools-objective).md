@@ -15,9 +15,7 @@
 * We will explore and possibly utilize the following **concepts**.
 
 - Machine learning 
-
 - Creating/drawing software 
-
 - UI features 
 
 
