@@ -1,7 +1,7 @@
 # **Example Task List**
 **9/18/2018**
 
-- [ ] Task 1 Implement grid drawing system
+- [x] Task 1 Implement grid drawing system
 - [ ] Task 2 
 - [ ] Task 3
 - [ ] Task 4
