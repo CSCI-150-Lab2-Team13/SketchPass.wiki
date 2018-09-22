@@ -1,9 +1,9 @@
 # **Example Task List**
 **9/18/2018**
 
-- [ ] task 1
-- [ ] task 2
-- [ ] task 3
-- [ ] task 4
+- [ ] Task 1 Implement grid drawing system
+- [ ] Task 2 
+- [ ] Task 3
+- [ ] Task 4
 
 _Attempt to complete by 9/29/2018_
