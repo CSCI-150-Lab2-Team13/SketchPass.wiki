@@ -1,6 +1,6 @@
 # What is it?
 
-* The **SketchPass** is a web-based application used for storing/generating passwords, or a password manager.
+* The **SketchPass** is a web-based application used for storing/generating passwords (known as a password manager).
 
 * It uses a sketch-based protection format to safeguard the list of passwords that you care about. 
 (e.g. - You draw a cat as your "sketch pass" then you use that same sketch, to be able to reenter your password vault.)
