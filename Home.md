@@ -27,7 +27,7 @@
 - Python (Version 3) 
 - Yarn (its just to install stuff) 
 - Django
-- as of (9/13) (we will continue to update and evolve here)
+- as of (9/25) (we will continue to update and evolve here)
 
 
 ***
