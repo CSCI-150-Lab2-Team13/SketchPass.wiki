@@ -1,5 +1,5 @@
-# **Example Task List**
-**9/18/2018**
+# **Sketchpass Task List**
+**9/25/2018**
 
 - [x] Task 1: Implement the grid drawing system
 - [ ] Task 2: Define and implement database structure
