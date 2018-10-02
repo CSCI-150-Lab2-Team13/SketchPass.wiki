@@ -39,7 +39,7 @@ From the domain the user should be able to register for an account and create a 
 * The graphical user interface needs to be inviting with a very recognizable logo to distinguish it from anyone else. The color scheme needs to be psychologically registering the correct themes within the user. For example McDonalds heavily uses the color red to evoke a sense of hunger and food. Our domain will have colors that will convey a sense of confidence, trust, sophistication, and security. To achieve this we can deploy different blue hues, shades of black, and orange tints in a tasteful manner for the user. As previously mentioned we will use stats to persuade the user to join us. We will also utilize a cozy domain format and a slick/fluid way of traversing the page. 
 
 
-# **3. USER INTERFACE**💻
+# **3. INTERFACE REQUIREMENTS**💻
 ***
 # 3.1) _**Interface Features**_
 * Front homepage, registration/sign in page, create sketchpass/ password generator, etc etc
