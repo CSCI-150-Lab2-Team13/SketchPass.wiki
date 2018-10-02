@@ -19,7 +19,7 @@
 * This wiki will extensively go over the various compartments, functions, and clientele/user experience to be undergone with this sophisticated project. This wiki will give a skeletal overview of the dependencies and prime objects that our team will bring to fruition in the numerous stages of development. 
 
 
-# **2. DISCRIPTION**📜
+# **2. DESCRIPTION**📜
 ***
 # 2.1) _**Project Components**_
 There are three main components of this project that are to be appraised: **the client**, **database**, and the **GUI**. 
