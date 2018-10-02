@@ -118,7 +118,6 @@ From the domain the user should be able to register for an account and create a 
 - React (its a framework) (Front end)
 - Python (Version 3) 
 - Yarn (its just to install stuff) 
-- Django 
 - as of (9/13) (we will continue to update and evolve here)
 
 
