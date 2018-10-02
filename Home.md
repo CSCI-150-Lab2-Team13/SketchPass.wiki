@@ -93,7 +93,7 @@ From the domain the user should be able to register for an account and create a 
 ***
 **Use Case Diagram**
 
-![Image of Yaktocat](https://media.discordapp.net/attachments/489219311676686364/496134772599422976/Basic_Use_Case_Diagram.png?width=738&height=586)
+![Use Case](https://media.discordapp.net/attachments/489219311676686364/496805990545621002/Basic_Use_Case_Diagram.png?width=838&height=670)
 
 **This maps out the overall flow the user will experience with this project. 
 
