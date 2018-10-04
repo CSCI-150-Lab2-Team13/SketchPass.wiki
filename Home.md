@@ -104,7 +104,6 @@ From the domain the user should be able to register for an account and create a 
 
 * We will explore and possibly utilize the following **concepts**.
 
-- Machine learning 
 - Creating/drawing software 
 - UI features 
 
@@ -117,7 +116,6 @@ From the domain the user should be able to register for an account and create a 
 - Javascript
 - React (its a framework) (Front end)
 - Python (Version 3) 
-- Yarn (its just to install stuff) 
 - as of (9/13) (we will continue to update and evolve here)
 
 
