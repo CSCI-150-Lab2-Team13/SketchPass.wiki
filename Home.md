@@ -114,7 +114,7 @@ From the domain the user should be able to register for an account and create a 
 - HTML 
 - CSS 
 - Javascript
-- React (its a framework) (Front end)
+- Django
 - Python (Version 3) 
 - as of (9/13) (we will continue to update and evolve here)
 
