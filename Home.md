@@ -73,9 +73,9 @@
 2.1.1 User Class 1 – The User 
 3.2.1.1 Functional requirement 1.1 
 **ID: FR1 **
-TITLE: User Registration**
-DESC:  A user should have the ability to register for an account using an established email and by creating a password via the SketchPass password draw prompt.**
-RAT: In order for the user to register for a SketchPass account.**
+TITLE: User Registration
+DESC:  A user should have the ability to register for an account using an established email and by creating a password via the SketchPass password draw prompt.
+RAT: In order for the user to register for a SketchPass account.
 DEP: None 
 
 3.2.1.2 Functional Requirement 1.2
