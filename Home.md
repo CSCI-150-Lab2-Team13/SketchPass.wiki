@@ -4,49 +4,28 @@
 ***
 
 # 1.1) _**Purpose**_
-- For years we have squandered and fell victim to password theft and all the terrible mishaps that stem from that carelessness. In this new day and age the criminals are adapting and turning to **cyber crime** more than ever and your first line of defense against them is a solid password. No. Not just a solid password, an unbreakable strong password and a safe vault to store them in since we as humans are prone to forgetfulness and mistake, the _**SketchPass**_ luckily does not do that.
-
+- For years, many have fallen victim to password and identity theft due to insecure passwords and the advancement of cracking technologies. Despite the knowledge that a strong password is necessary to prevent against this, often the decision is made to reuse previous passwords or to use simple passwords due to the ability to remember them easier, leading to significant risk. Even with traditional password managers, the problem of having to remember a very long, complicated master password deters many from securing themselves.
 
 # 1.2) What is it?
 
-* The **SketchPass** is a web based application used for storing/generating passwords.
+* The **SketchPass** is a web-based application used for storing/generating passwords.
 
-* It uses a sketch based protection format to safeguard the list of passwords that you care about. 
-(e.g. - You draw a cat as your "sketch pass" then you use that same sketch, to be able to reenter your password vault.)
+* It uses a sketch-based master password via a 7x7 grid with a variety of colors in order to safeguard your passwords. Due to the human ability to remember images more than words, this "sketchpass" remains easy to remember yet difficult to crack.
+(e.g. - You draw a cat in the grid as your "sketchpass" then you use that same sketch, to log in to your password vault.)
 
 # 1.3) _**Overview**_
 
-* This wiki will extensively go over the various compartments, functions, and clientele/user experience to be undergone with this sophisticated project. This wiki will give a skeletal overview of the dependencies and prime objects that our team will bring to fruition in the numerous stages of development. 
-
-
-# **2. DESCRIPTION**📜
-***
-# 2.1) _**Project Components**_
-There are three main components of this project that are to be appraised: **the client**, **database**, and the **GUI**. 
-
-<strong>2.1.1) The Client</strong>
-* The client is the most valued component to be considered every step of the way of this project. This user-interactive process needs to feel like an investment in self-security and offer complete reassurance. The client has the role of visiting the project's web domain where he/she will be able to see all of the statistical reasoning and logic behind needing to safely store and generate tougher passwords for his/her daily web life. There is nothing more assuring than statistical rationalizing, in the famous words of rap artist/businessman Jay Z:
->"Men lie, Women lie,
->numbers don't.".
-
-
-From the domain the user should be able to register for an account and create a sketch based password to guard his valuables. There is only one type of user and that is the one registering and saving his/her passwords.
-
-<strong>2.1.2) Database</strong>
-* The database needs to be sturdy and efficient for the purpose of storing their valuable information as well as reliably time responsive. This will store user accounts as well as several different categories/filters of sensitive information for the client/user.
-
-<strong>2.1.3) GUI</strong>
-* The graphical user interface needs to be inviting with a very recognizable logo to distinguish it from anyone else. The color scheme needs to be psychologically registering the correct themes within the user. For example McDonalds heavily uses the color red to evoke a sense of hunger and food. Our domain will have colors that will convey a sense of confidence, trust, sophistication, and security. To achieve this we can deploy different blue hues, shades of black, and orange tints in a tasteful manner for the user. As previously mentioned we will use stats to persuade the user to join us. We will also utilize a cozy domain format and a slick/fluid way of traversing the page. 
+* This wiki will extensively go over the various compartments, functions, and clientele/user experience to be undergone with this project. This wiki will give an overview of the project and its components.
 
 
 # **3. INTERFACE REQUIREMENTS**💻
 ***
 # 3.1) _**Interface Features**_
-* Front homepage, registration/sign in page, create sketchpass/ password generator, etc etc
+* Front homepage, registration/sign in page, create sketchpass/ password generator, subject to change.
 
 ### **_A._**
 ![Front Main Page](https://media.discordapp.net/attachments/489219311676686364/496198748804874240/wireframe_main_1.PNG?width=363&height=586)
-* This is the front main page, the attention grabber that will sell our idea to the user and assure a safe and secure experience in safeguarding their passwords. 
+* This is the initial plan for the layout
 ***
 ### **_B._**
 
@@ -86,7 +65,7 @@ From the domain the user should be able to register for an account and create a 
 
 ![NewPassWordGenerator](https://media.discordapp.net/attachments/489219311676686364/496199006850908160/wireframe_newpassword_1.PNG?width=458&height=585)
 
-* This is the port for auto generating a new password.
+* This is for auto-generating a new password.
 ***
 
 
