@@ -155,7 +155,7 @@ DEP: FR2
 ***
 **Use Case Diagram**
 
-![Use Case](https://media.discordapp.net/attachments/489219311676686364/496805990545621002/Basic_Use_Case_Diagram.png?width=838&height=670)
+![Use Case](https://www.lucidchart.com/documents/edit/efced0c6-42b2-4928-854b-d7c872092e8f/0)
 
 **This maps out the overall flow the user will experience with this project. 
 
