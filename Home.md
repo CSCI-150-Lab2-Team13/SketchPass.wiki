@@ -18,9 +18,9 @@
 * This wiki will extensively go over the various compartments, functions, and clientele/user experience to be undergone with this project. This wiki will give an overview of the project and its components.
 
 
-# **3. INTERFACE REQUIREMENTS**💻
+# **2. INTERFACE REQUIREMENTS**💻
 ***
-# 3.1) _**Interface Features**_
+# 2.1) _**Interface Features**_
 * Front homepage, registration/sign in page, create sketchpass/ password generator, subject to change.
 
 ### **_A._**
@@ -68,7 +68,7 @@
 * This is for auto-generating a new password.
 ***
 
-
+# **3. FUNCTIONAL REQUIREMENTS**
 # Functional Requirement 3.2
 2.1.1 User Class 1 – The User 
 3.2.1.1 Functional requirement 1.1 
