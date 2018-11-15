@@ -182,7 +182,7 @@ DEP: FR2
 
 
 **Class Diagram**
-![Class Diagram] (https://gyazo.com/9e1369bd440d1307cfa86de5d9a389fb)
+![Class Diagram](https://gyazo.com/9e1369bd440d1307cfa86de5d9a389fb)
 
 # **5. Tools**🛠
  
