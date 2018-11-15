@@ -180,6 +180,10 @@ DEP: FR2
 
 **This maps out the overall flow the user will experience with this project. 
 
+
+**Class Diagram**
+![Class Diagram] (https://gyazo.com/9e1369bd440d1307cfa86de5d9a389fb)
+
 # **5. Tools**🛠
  
 
