@@ -19,7 +19,7 @@
 
 
 # **2. INTERFACE REQUIREMENTS**💻
-***
+
 # 2.1) _**Interface Features**_
 * Front homepage, registration/sign in page, create sketchpass/ password generator, subject to change.
 
