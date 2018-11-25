@@ -1,5 +1,32 @@
+# **Directory**
+
+
+<a href="#headers">Introduction</a>
+<br>
+
+<a href="#Inter">Interface requirements</a>
+<br>
+
+<a href="#FRQ">Functional Requirements</a>
+<br>
+
+<a href="#DIA">Diagrams</a>
+<br>
+
+<a href="#tools">Tools</a>
+<br>
+
+<a href="#Obj">Overall Objective</a>
+<br>
+
+***
+
 ![](https://gyazo.com/9e1369bd440d1307cfa86de5d9a389fb)
+<a id="user-content-headers" class="anchor" href="#headers" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"></path></svg></a>
 # **1. INTRODUCTION**🐱‍👓
+
+
+
 
 ***
 
@@ -17,6 +44,9 @@
 
 * This wiki will extensively go over the various compartments, functions, and clientele/user experience to be undergone with this project. This wiki will give an overview of the project and its components.
 
+
+
+<a id="user-content-Inter" class="anchor" href="#Inter" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"></path></svg></a>
 
 # **2. INTERFACE REQUIREMENTS**💻
 
@@ -67,6 +97,8 @@
 
 * This is for auto-generating a new password.
 ***
+
+<a id="user-content-FRQ" class="anchor" href="#FRQ" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"></path></svg></a>
 
 # **3. FUNCTIONAL REQUIREMENTS**
 # Functional Requirement 3.2
@@ -180,7 +212,7 @@ RAT: In order for a user to search for a password based on website name.
 DEP: FR2
 
 
-
+<a id="user-content-DIA" class="anchor" href="#DIA" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"></path></svg></a>
 
 # **4. DIAGRAMS**📈
 ***
@@ -193,6 +225,13 @@ DEP: FR2
 
 **Class Diagram**
 ![Class Diagram](https://cdn.discordapp.com/attachments/489219311676686364/512746958440366091/discord_junk.png)
+
+***
+
+
+<a id="user-content-tools" class="anchor" href="#tools" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"></path></svg></a>
+
+
 # **5. Tools**🛠
  
 
@@ -217,6 +256,9 @@ DEP: FR2
 
 
 ***
+
+<a id="user-content-Obj" class="anchor" href="#Obj" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"></path></svg></a>
+
 # **6. OVERALL OBJECTIVE**🏁🛫
 
 * Make this work and pass 150 with flying colors and put a smile on Liu's face.
