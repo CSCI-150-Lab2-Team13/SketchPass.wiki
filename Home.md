@@ -233,32 +233,17 @@ DEP: FR2
 
 
 # **5. Tools**🛠
- 
-
-* **_We will use several different languages, both front end and back end, to integrate together to be able to make a versatile project _**
-
-* We will explore and possibly utilize the following **concepts**.
-
-- Creating/drawing software 
-- UI features 
-
-
-
-* We will explore and possibly utilize the following **languages**. 
+* We utilize the following:
 
 - HTML 
 - CSS 
 - Javascript
 - p5.js
 - Django
-- Python (Version 3) 
+- Python (Version 2.7) 
 - as of (9/13) (we will continue to update and evolve here)
 
 
 ***
 
 <a id="user-content-Obj" class="anchor" href="#Obj" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"></path></svg></a>
-
-# **6. OVERALL OBJECTIVE**🏁🛫
-
-* Make this work and pass 150 with flying colors and put a smile on Liu's face.
