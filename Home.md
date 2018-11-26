@@ -15,8 +15,6 @@
 
 <a href="#tools">Tools</a>
 <br>
-
-<a href="#Obj">Overall Objective</a>
 <br>
 
 ***
