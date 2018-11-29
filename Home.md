@@ -222,7 +222,7 @@ DEP: FR2
 
 
 **Class Diagram**
-![Class Diagram](https://cdn.discordapp.com/attachments/489219311676686364/512746958440366091/discord_junk.png)
+![Class Diagram](https://cdn.discordapp.com/attachments/495026570461708288/517554401817264129/finaldiagram.jpg)
 
 ***
 
