@@ -100,10 +100,10 @@
 
 # **3. FUNCTIONAL REQUIREMENTS**
 # Functional Requirement 3.2
-2.1.1 User Class 1 – The User 
+2.1.1 User Class 1 – MyUser 
+
 3.2.1.1 Functional requirement 1.1 
 **ID: FR1 **
-
 TITLE: User Registration
 
 DESC:  A user should have the ability to register for an account using an established email and by creating a password via the SketchPass password draw prompt.
@@ -120,8 +120,28 @@ RAT: In order for a user to log-in to their SketchPass account.
 DEP: FR1
 ***
 
-3.2.1.3 Functional Requirement 1.3
+3.2.2 User Class 2 - Application  
+3.2.2.1 Functional Requirement 2.1
 
+**ID: FR1 **
+TITLE: User Registration
+
+DESC:  A user should have the ability to register for an account using an established email and by creating a password via the SketchPass password draw prompt.
+RAT: In order for the user to register for a SketchPass account.
+DEP: None 
+***
+
+3.2.2.2 Functional Requirement 2.2
+**ID: FR2 **
+TITLE: User Log-In
+
+DESC:  Once a user has created an account with all the requirements filled in they have the ability to log-in to the SketchPass account.
+RAT: In order for a user to log-in to their SketchPass account.
+DEP: FR1
+***
+
+
+3.2.2.3 Functional Requirement 2.3
 **ID: FR3**
 TITLE: Retrieve Password
 
@@ -130,9 +150,9 @@ RAT: In order for a user to retrieve their SketchPass account password.
 DEP: FR1
 ***
 
-3.2.1.4 Functional Requirement 1.4
+3.2.2.4 Functional Requirement 2.4
 
-**ID: FR4** 
+**ID: FR3** 
 TITLE: Edit Account Information
 
 DESC: Given that the user in logged in the user should be able to edit their account information such as their Sketchpass password and email that they used to register.
@@ -140,7 +160,7 @@ RAT: In order for a user to edit their account information.
 DEP: FR2
 ***
 
-3.2.1.5 Functional Requirement 1.5
+3.2.2.5 Functional Requirement 2.5
 
 **ID: FR5**
 TITLE: Store Password in SketchPass
@@ -150,27 +170,27 @@ RAT: In order for the user to store a password on the website.
 DEP: FR2
 ***
 
-3.2.1.6 Functional Requirement 1.6
+3.2.2.6 Functional Requirement 2.6
 
 **ID: FR6**
 TITLE: Edit/Delete Stored Password in SketchPass
 
 DESC: Given that  user is logged in the user should be able to edit and save changes or delete a currently existing password for the desired site.
-RAT: In order for a user to edit or delete a currently existing sketchpass drawn password.
-DEP: FR2 , FR6
+RAT: In order for a user to edit or delete a currently existing SketchPass password.
+DEP: FR2 , FR4
 ***
 
-3.2.1.7 Functional Requirement 1.7
+3.2.2.7 Functional Requirement 2.7
 
 **ID: FR7** 
 TITLE: Using Sketchpass password generator
 
-DESC: Givent  A user should be able to log-in to their given site of choice using sketchpass to generate the password to be put into that sites login if a sketch has been created for that site.
+DESC: Given  A user should be able to log-in to their given site of choice using SketchPass to generate the password to be put into that sites login if a sketch has been created for that site.
 RAT: In order for a user to use sketchpass as a password generator for a certain site.
 DEP: FR2
 ***
 
-3.2.1.8 Functional Requirement 1.8
+3.2.2.8 Functional Requirement 2.8
 
 **ID: FR8**
 TITLE: Sort Passwords on SketchPass
@@ -180,7 +200,7 @@ RAT: In order for a user to sort their passwords.
 DEP: FR2
 ***
 
-3.2.1.9 Functional Requirement 1.9
+3.2.2.9 Functional Requirement 2.9
 
 **ID: FR9**
 TITLE: Search Passwords on SketchPass
@@ -190,7 +210,7 @@ RAT: In order for a user to search for a password based on website name.
 DEP: FR2
 ***
 
-3.2.1.10 Functional Requirement 1.10
+3.2.2.10 Functional Requirement 2.10
 
 **ID: FR10**
 TITLE: Search Passwords -No match found 
@@ -200,7 +220,7 @@ RAT: In order for a user to do a new search for a password if no match is found.
 DEP: FR2,FR9
 ***
 
-3.2.1.11 Functional Requirement 1.11
+3.2.2.11 Functional Requirement 2.11
 
 **ID: FR11**
 TITLE: Copy password / Copy Username 
@@ -208,6 +228,34 @@ TITLE: Copy password / Copy Username
 DESC: Given the user is logged the user should be able to copy the username and password and will be alerted by the website that he has copied either username/password to his clipboard
 RAT: In order for a user to search for a password based on website name.
 DEP: FR2
+***
+
+3.2.3 User Class 3 - Website  
+3.2.3.1 Functional Requirement 3.1
+
+**ID: FR1**
+TITLE: Store Password in SketchPass
+
+DESC: Given that a user wants to store a website on SketchPass the user should be able to by providing the url, website name, username, description, category, and the password.
+RAT: In order for the user to store a password on the website.
+DEP: N/A
+***
+3.2.3.2 Functional Requirement 3.2
+**ID: FR2**
+TITLE: Edit Website Information 
+DESC: Given that a user wants to edit a website stored on SketchPass the user should be able to edit either the url, website name, username, description, category, and or the password.
+RAT: In order for the user to store a password on the website.
+DEP: FR1
+***
+
+3.2.3.3 Functional Requirement 3.3
+**ID: FR3**
+TITLE: Generate Password
+DESC: Given that a user wants to edit or add a website on SketchPass the user should be able to Generate a password and providing the desired length, decide if he wants capital letters, symbols, and or numbers.
+RAT: In order for the user to generate a password for the website.
+DEP: FR1,FR2
+***
+
 
 
 <a id="user-content-DIA" class="anchor" href="#DIA" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"></path></svg></a>
