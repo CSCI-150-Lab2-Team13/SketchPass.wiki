@@ -284,7 +284,7 @@ DEP: FR1,FR2
 ***
 **Use Case Diagram**
 
-![Use Case](https://cdn.discordapp.com/attachments/489219311676686364/512734276643717139/Use_case_sketchpass.png)
+![Use Case](https://cdn.discordapp.com/attachments/495026570461708288/520092182204514315/SketchPass_use_case.png)
 
 **This maps out the overall flow the user will experience with this project. 
 
